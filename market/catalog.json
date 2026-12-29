@@ -1,1493 +1,268 @@
 {
   "schemaVersion": 1,
-  "name": "鲸落影视 JLPlay 插件市场",
-  "description": "鲸落影视（JLPlay）自有插件市场订阅源：未内置 koreplugin 插件与本体同批构建、同一正式签名（仅适用于鲸落影视 arm64 版）；kind=vpm 条目为 VPM 模块（自带签名，安装时走 VPM 验签与信任确认，不绑定 guard）。",
-  "updatedAt": "2026-12-29T08:17:55Z",
+  "name": "Koreplay 自签名插件市场",
+  "description": "liweidee/Koreplay 自签名版本专用的本体与插件市场；只收录由自有发布密钥签名、与该仓库 Release 同批构建的包。",
+  "updatedAt": "2026-12-29T00:00:00Z",
+  "releaseCertificateSha256": "",
+  "mirrors": [],
   "entries": [
+    {
+      "id": "host",
+      "name": "Koreplay 自签名本体",
+      "kind": "host",
+      "description": "由 liweidee/Koreplay 自建发布工作流签名的应用本体。",
+      "category": "本体",
+      "versions": []
+    },
+    {
+      "id": "ui",
+      "name": "Koreplay 界面",
+      "kind": "plugin",
+      "description": "首页、媒体浏览、设置与播放器界面。",
+      "category": "界面",
+      "versions": []
+    },
+    {
+      "id": "media3",
+      "name": "Media3 / Exo 播放器",
+      "kind": "plugin",
+      "description": "Media3 播放引擎。",
+      "category": "播放器",
+      "versions": []
+    },
     {
       "id": "ijk",
       "name": "IJK 播放器",
       "kind": "plugin",
-      "description": "IJK 播放引擎，未内置，按需安装。",
-      "versions": [
-        {
-          "version": "1.0.40",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.40/ijk-arm64-v8a.koreplugin",
-          "size": 6253115,
-          "sha256": "19c0f096cb98a56e0173e49ab4ed95d9bec6c801afb077187b9a104f8d66c55c",
-          "guardSha256": "4dcd38a1524b92d9dac9bf9368e5fe4bba1250cbf7880b79e9213b61b1a97ba1",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-29T04:29:27Z",
-          "notes": "与鲸落影视 JLPlay v2.0.0-b40 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.38",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.38/ijk-arm64-v8a.koreplugin",
-          "size": 6253117,
-          "sha256": "bcc2bb7c43a3dccf027a534cef019a175eccc83b9b01c62624862de095e4b7a8",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T12:36:51Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b38 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.33",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.33/ijk-arm64-v8a.koreplugin",
-          "size": 6253116,
-          "sha256": "5462b3e7118a1b5ec68837927546993e4bbddda7c553dd29bfd797caad85188a",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T06:19:57Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b33 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.32",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.32/ijk-arm64-v8a.koreplugin",
-          "size": 6253116,
-          "sha256": "90b3cdecbb384bdf0b65e7ea3f4bd9e9a5274ca4bf437d092e444461915b5862",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T05:13:40Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b32 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.31",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.31/ijk-arm64-v8a.koreplugin",
-          "size": 6253118,
-          "sha256": "67c039a15760f47623eb7eb88210a9517a69941df0f0f4b5b6191d7c9a4333ca",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T01:37:47Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b31 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.30",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.30/ijk-arm64-v8a.koreplugin",
-          "size": 6253116,
-          "sha256": "c2d2a3b691f18164f040bda00ab7175368443add3c27f49e0ab38bcb0c6a38c3",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T00:55:12Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b30 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.26",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.26/ijk-arm64-v8a.koreplugin",
-          "size": 6253116,
-          "sha256": "6bf61e28b0e46a43a81b5efe60fe930aaa86a91f2450e265aa189f5862fd4049",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T00:20:52Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b26 同批构建，正式签名；需配套本体（guard 校验）。"
-        }
-      ]
+      "description": "IJK 播放引擎。",
+      "category": "播放器",
+      "versions": []
+    },
+    {
+      "id": "java",
+      "name": "Java 运行时",
+      "kind": "plugin",
+      "description": "Java 接口运行支持。",
+      "category": "运行时",
+      "versions": []
+    },
+    {
+      "id": "python",
+      "name": "Python 运行时",
+      "kind": "plugin",
+      "description": "Python 接口运行支持。",
+      "category": "运行时",
+      "versions": []
+    },
+    {
+      "id": "quickjs",
+      "name": "QuickJS 运行时",
+      "kind": "plugin",
+      "description": "JavaScript 接口运行支持。",
+      "category": "运行时",
+      "versions": []
     },
     {
       "id": "node",
       "name": "Node.js 运行时",
       "kind": "plugin",
-      "description": "Node.js 接口与项目运行支持，未内置，按需安装。",
-      "versions": [
-        {
-          "version": "1.0.40",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.40/node-arm64-v8a.koreplugin",
-          "size": 37245491,
-          "sha256": "41463f3bece02793c09c11522c0dc969ae1eb94a3f933a1a10dbc8cbaebfb975",
-          "guardSha256": "4dcd38a1524b92d9dac9bf9368e5fe4bba1250cbf7880b79e9213b61b1a97ba1",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-29T04:29:27Z",
-          "notes": "与鲸落影视 JLPlay v2.0.0-b40 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.38",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.38/node-arm64-v8a.koreplugin",
-          "size": 37245491,
-          "sha256": "6c19a7260269bb427c9544e0c6f14ead53e3d7a38370d8653524acedf1f397f3",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T12:36:51Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b38 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.33",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.33/node-arm64-v8a.koreplugin",
-          "size": 37245490,
-          "sha256": "d8f3262342f0e4d6b5dedb3ff3e20010ba378a0ffa280dbd756a18bb0c7020ae",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T06:19:57Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b33 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.32",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.32/node-arm64-v8a.koreplugin",
-          "size": 37245490,
-          "sha256": "1db396065c100290abe3e8d0b273aed9a098ea3b5199a79ddac8c5c2868605e9",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T05:13:40Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b32 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.31",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.31/node-arm64-v8a.koreplugin",
-          "size": 37245492,
-          "sha256": "37cc4b0e35982d57b99af1e4db303b751f804d59812ba04a504c2a1124cd3e62",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T01:37:47Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b31 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.30",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.30/node-arm64-v8a.koreplugin",
-          "size": 37245490,
-          "sha256": "416fe02c9cd7093777514230634a003152a1e259a757dbed7b0504891f53d796",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T00:55:12Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b30 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.26",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.26/node-arm64-v8a.koreplugin",
-          "size": 37245490,
-          "sha256": "0d34e3e0bac060622992f869c7821fb8cac9d0f7e4dd76deab522b93c07740de",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T00:20:52Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b26 同批构建，正式签名；需配套本体（guard 校验）。"
-        }
-      ]
-    },
-    {
-      "id": "zhuiju",
-      "name": "追剧",
-      "kind": "plugin",
-      "description": "追剧推荐、追更周历、详情页追更与剧评、高级配置",
-      "versions": [
-        {
-          "version": "1.0.40",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.40/zhuiju-arm64-v8a.koreplugin",
-          "size": 637982,
-          "sha256": "2bfb3068042fb9aea1cceb4cc92dc5257a7b794383b538bee1e50ccc6522fcbb",
-          "guardSha256": "4dcd38a1524b92d9dac9bf9368e5fe4bba1250cbf7880b79e9213b61b1a97ba1",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-29T04:29:27Z",
-          "notes": "与鲸落影视 JLPlay v2.0.0-b40 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.38",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.38/zhuiju-arm64-v8a.koreplugin",
-          "size": 638024,
-          "sha256": "a61a570c46eaf358880b533d2f0f1c33631ced3c8e4be1ae77a49ba22a3bf472",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T12:36:51Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b38 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.33",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.33/zhuiju-arm64-v8a.koreplugin",
-          "size": 638024,
-          "sha256": "00fc4a475a14560be16ecf5f638193c9368762f17966b601cb60b5d4d8c61b59",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T06:19:57Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b33 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.32",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.32/zhuiju-arm64-v8a.koreplugin",
-          "size": 638025,
-          "sha256": "c23d7a1ad97af83f3e3f918a8013a2e30b73a80161b1898d33c34bc060cd568c",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T05:13:40Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b32 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.31",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.31/zhuiju-arm64-v8a.koreplugin",
-          "size": 638027,
-          "sha256": "2c008c2458356d33920a3f6b851c8e259572314305b641b4b164f2061c76d783",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T01:37:47Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b31 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.30",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.30/zhuiju-arm64-v8a.koreplugin",
-          "size": 638024,
-          "sha256": "d60087f255d6b2fccebad498f15e611d88e5ad4dbbbc3f033a8ca0d1cf6995c6",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T00:55:12Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b30 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.26",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.26/zhuiju-arm64-v8a.koreplugin",
-          "size": 638025,
-          "sha256": "1d4c23b1b559d2a05313d61ef49ddfa52d622ecc29da9bbb016035d714ec377b",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T00:20:52Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b26 同批构建，正式签名；需配套本体（guard 校验）。"
-        }
-      ]
+      "description": "Node.js 接口与项目运行支持。",
+      "category": "运行时",
+      "versions": []
     },
     {
       "id": "nodeprojects",
       "name": "Node.js 项目管理器",
       "kind": "plugin",
-      "description": "导入本地 Node.js 项目，安装 npm 依赖，独立启动、停止和查看实时日志",
-      "versions": [
-        {
-          "version": "1.0.40",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.40/nodeprojects-arm64-v8a.koreplugin",
-          "size": 227895,
-          "sha256": "e001495bfbe2b0851a749f9256ba405323e9a8f7f5efc5bc8e44e258a1c28654",
-          "guardSha256": "4dcd38a1524b92d9dac9bf9368e5fe4bba1250cbf7880b79e9213b61b1a97ba1",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-29T04:29:27Z",
-          "notes": "与鲸落影视 JLPlay v2.0.0-b40 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.38",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.38/nodeprojects-arm64-v8a.koreplugin",
-          "size": 227896,
-          "sha256": "6442c3437ee1c12fa197bf9245011c1ba717be8cbccd7318d429d9948d5c5c67",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T12:36:51Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b38 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.33",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.33/nodeprojects-arm64-v8a.koreplugin",
-          "size": 227897,
-          "sha256": "808ea6de5d8f2480ecf3775d996ccdcf882ad8bb16fe8075bf6db3b74193ac83",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T06:19:57Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b33 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.32",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.32/nodeprojects-arm64-v8a.koreplugin",
-          "size": 227897,
-          "sha256": "96d4db3f2cf7c995fa4aebfddd1c29606ce9b95714739c29d1ec288ca0da7723",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T05:13:40Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b32 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.31",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.31/nodeprojects-arm64-v8a.koreplugin",
-          "size": 227899,
-          "sha256": "7333e55d799ac5d5dd407ecd374a6ecf6b548b0d919a1928f1e7222e89234807",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T01:37:47Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b31 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.30",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.30/nodeprojects-arm64-v8a.koreplugin",
-          "size": 227897,
-          "sha256": "dbedfadfa7ef1654e71bad3b001608c4f3dbecd8da9673e88c7dc406cb3d7ded",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T00:55:12Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b30 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.26",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.26/nodeprojects-arm64-v8a.koreplugin",
-          "size": 227897,
-          "sha256": "f4effeea79db07253965ad76ec3a825a6215681bbb61c577e3d464433113dd93",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T00:20:52Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b26 同批构建，正式签名；需配套本体（guard 校验）。"
-        }
-      ]
+      "description": "导入本地 Node.js 项目并管理依赖、进程与日志。",
+      "category": "扩展",
+      "versions": []
     },
     {
       "id": "ssh",
       "name": "SSH 管理",
       "kind": "plugin",
-      "description": "管理多台 SSH 主机、使用交互终端、监控系统资源、浏览和传输文件、编辑代码及管理 Docker 容器。",
-      "versions": [
-        {
-          "version": "1.0.40",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.40/ssh-arm64-v8a.koreplugin",
-          "size": 633429,
-          "sha256": "ffaeb2553d399c1f5c3734e6a0ff3fd20eddc5c6645aa609c6140bee81286af8",
-          "guardSha256": "4dcd38a1524b92d9dac9bf9368e5fe4bba1250cbf7880b79e9213b61b1a97ba1",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-29T04:29:27Z",
-          "notes": "与鲸落影视 JLPlay v2.0.0-b40 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.38",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.38/ssh-arm64-v8a.koreplugin",
-          "size": 633431,
-          "sha256": "23a51d02ef7ef188eac1d29f03d77b0cc2f5503ca9e94468fae8b9fe6763cc1d",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T12:36:51Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b38 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.33",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.33/ssh-arm64-v8a.koreplugin",
-          "size": 633432,
-          "sha256": "d7806ccd51b896b3d70fc129e91607812fe40068eba7abbba262baadba23ca73",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T06:19:57Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b33 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.32",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.32/ssh-arm64-v8a.koreplugin",
-          "size": 633431,
-          "sha256": "2f227c90d0f4fcc9a3cfea9ba74e7fda510452fbaca26b6a61c43d16f7b2cfd2",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T05:13:40Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b32 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.31",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.31/ssh-arm64-v8a.koreplugin",
-          "size": 633433,
-          "sha256": "9bb237704d0ddfc930dc37533dcf1d0e729413c01d946840d6a81a8456daf7ec",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T01:37:47Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b31 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.30",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.30/ssh-arm64-v8a.koreplugin",
-          "size": 633432,
-          "sha256": "86927d9d75f2729acc42a68931711d670d0b94095852db66ee0f77c295376d17",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T00:55:12Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b30 同批构建，正式签名；需配套本体（guard 校验）。"
-        }
-      ]
+      "description": "管理 SSH 主机、终端、文件与 Docker。",
+      "category": "扩展",
+      "versions": []
     },
     {
       "id": "webpages",
       "name": "网页",
       "kind": "plugin",
-      "description": "从底部导航浏览网页，支持媒体资源、搜索与播放。",
-      "versions": [
-        {
-          "version": "1.0.40",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.40/webpages-arm64-v8a.koreplugin",
-          "size": 112725,
-          "sha256": "18a49a2577b2c9ccef0b3151fdcd8ceaca0b15c6287dadb54052ee0c27eec17c",
-          "guardSha256": "4dcd38a1524b92d9dac9bf9368e5fe4bba1250cbf7880b79e9213b61b1a97ba1",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-29T04:29:27Z",
-          "notes": "与鲸落影视 JLPlay v2.0.0-b40 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.38",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.38/webpages-arm64-v8a.koreplugin",
-          "size": 112727,
-          "sha256": "fe250695828c9001f63443e8bd3a05cc9defadabc471e5ab86d3645a83881b6a",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T12:36:51Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b38 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.33",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.33/webpages-arm64-v8a.koreplugin",
-          "size": 112724,
-          "sha256": "c084d0346e672aa395153d7791f0468d4b6f85a20889ee127d137b6a9a99e8b6",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T06:19:57Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b33 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.32",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.32/webpages-arm64-v8a.koreplugin",
-          "size": 112724,
-          "sha256": "e4fb551cf217ffb9bba8c00be4ea365a0cdeca8e48db28a84064dbb9ab282090",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T05:13:40Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b32 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.31",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.31/webpages-arm64-v8a.koreplugin",
-          "size": 112727,
-          "sha256": "a0afa1bc45895b7582a231b0bccf6149c5ad75cd119341f1e2fa4e452f468bcd",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T01:37:47Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b31 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.30",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.30/webpages-arm64-v8a.koreplugin",
-          "size": 112724,
-          "sha256": "3de1901462579e2dd627e04cca74e22366127edd6e53e7dd67292375498b0058",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T00:55:12Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b30 同批构建，正式签名；需配套本体（guard 校验）。"
-        }
-      ]
+      "description": "浏览网页、搜索并播放页面媒体资源。",
+      "category": "扩展",
+      "versions": []
+    },
+    {
+      "id": "zhuiju",
+      "name": "追剧",
+      "kind": "plugin",
+      "description": "追剧推荐、追更、剧评与高级配置。",
+      "category": "扩展",
+      "versions": []
     },
     {
       "id": "novel",
       "name": "小说",
       "kind": "plugin",
-      "description": "小说书架、分类与搜索，支持阅读进度与本机离线下载",
-      "versions": [
-        {
-          "version": "1.0.40",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.40/novel-arm64-v8a.koreplugin",
-          "size": 253941,
-          "sha256": "ce748bd8f66e65ad5246dd58ea40e1ee4df69f24b2a76bdf806ac1eb6848478d",
-          "guardSha256": "4dcd38a1524b92d9dac9bf9368e5fe4bba1250cbf7880b79e9213b61b1a97ba1",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-29T04:29:27Z",
-          "notes": "与鲸落影视 JLPlay v2.0.0-b40 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.38",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.38/novel-arm64-v8a.koreplugin",
-          "size": 157590,
-          "sha256": "5f0a9d25b0686586c67e807737ea15ae740bbc78334333263d717a23a6b7f8cc",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T12:36:51Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b38 同批构建，正式签名；需配套本体（guard 校验）。"
-        }
-      ]
+      "description": "小说阅读扩展。",
+      "category": "扩展",
+      "versions": []
     },
     {
       "id": "comic",
       "name": "漫画",
       "kind": "plugin",
-      "description": "漫画书架、分类与搜索，支持条漫滚动与页漫翻页两种阅读模式",
-      "versions": [
-        {
-          "version": "1.0.40",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.40/comic-arm64-v8a.koreplugin",
-          "size": 217616,
-          "sha256": "8758d596bafe96ded32169d980df7378ae4170447f4b5ac8cf1ab3098021fc7a",
-          "guardSha256": "4dcd38a1524b92d9dac9bf9368e5fe4bba1250cbf7880b79e9213b61b1a97ba1",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-29T04:29:27Z",
-          "notes": "与鲸落影视 JLPlay v2.0.0-b40 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.38",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.38/comic-arm64-v8a.koreplugin",
-          "size": 162221,
-          "sha256": "854374e662112032dd609d7e0b0d7c976551e286cfc12d9a84315aad93ee1bc1",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T12:36:51Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b38 同批构建，正式签名；需配套本体（guard 校验）。"
-        }
-      ]
+      "description": "漫画阅读扩展。",
+      "category": "扩展",
+      "versions": []
     },
     {
       "id": "audio",
       "name": "听书",
       "kind": "plugin",
-      "description": "听书书架与播放页，支持后台播放、章节切换与阅读进度",
-      "versions": [
-        {
-          "version": "1.0.40",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.40/audio-arm64-v8a.koreplugin",
-          "size": 194711,
-          "sha256": "72d124a592aca091ba663f735a1856767ce5034ea378f0d69e38d715f81b8768",
-          "guardSha256": "4dcd38a1524b92d9dac9bf9368e5fe4bba1250cbf7880b79e9213b61b1a97ba1",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-29T04:29:27Z",
-          "notes": "与鲸落影视 JLPlay v2.0.0-b40 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.38",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.38/audio-arm64-v8a.koreplugin",
-          "size": 126959,
-          "sha256": "ecd929173cbd57190707035566abd0d90763b565ac6b5846e38bde2a64213c9a",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T12:36:51Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b38 同批构建，正式签名；需配套本体（guard 校验）。"
-        }
-      ]
+      "description": "听书与有声内容扩展。",
+      "category": "扩展",
+      "versions": []
     },
     {
       "id": "demo",
       "name": "计算器 Demo",
       "kind": "plugin",
-      "description": "独立扩展示例：表达式计算、状态管理与结果弹窗",
-      "versions": [
-        {
-          "version": "1.0.40",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.40/demo-arm64-v8a.koreplugin",
-          "size": 66682,
-          "sha256": "58dbfba1dbd0681ecdc63164694c69e567660ddc3d5d18000d94d21396353cbd",
-          "guardSha256": "4dcd38a1524b92d9dac9bf9368e5fe4bba1250cbf7880b79e9213b61b1a97ba1",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-29T04:29:27Z",
-          "notes": "与鲸落影视 JLPlay v2.0.0-b40 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.38",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.38/demo-arm64-v8a.koreplugin",
-          "size": 66686,
-          "sha256": "b13101cf5b71efc9e7e6a6847543a1a7615f1093ed8d1287f5b043ba5291b1e7",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T12:36:51Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b38 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.33",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.33/demo-arm64-v8a.koreplugin",
-          "size": 66686,
-          "sha256": "df239e728172ec33d7276734870efe0521bf96f8c883bbd8f59bb6f022567eac",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T06:19:57Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b33 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.32",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.32/demo-arm64-v8a.koreplugin",
-          "size": 66685,
-          "sha256": "4d05cfce347bb649de4c56bccccc46751d1657620830ece8e8eb01a4a1144197",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T05:13:40Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b32 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.31",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.31/demo-arm64-v8a.koreplugin",
-          "size": 66686,
-          "sha256": "5d580e413f05a131fa73dc3ea018abf6781572cd2c3cbdf3f96a8ac6bf61cce0",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T01:37:47Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b31 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.30",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.30/demo-arm64-v8a.koreplugin",
-          "size": 66686,
-          "sha256": "dea6309faa290bdf098309b0a78f67845cddb379ef4ae6ea4778d464c611378c",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T00:55:12Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b30 同批构建，正式签名；需配套本体（guard 校验）。"
-        },
-        {
-          "version": "1.0.26",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.26/demo-arm64-v8a.koreplugin",
-          "size": 66684,
-          "sha256": "f0f37766262b43a4774334b163301df47f5831782da6eeeedc37ca6942d22584",
-          "guardSha256": "4fc6b37acc4b0728c4bb0355c3f80caca862eaafac5005f6dfca7844c9b703ab",
-          "minSdk": 26,
-          "minHostApi": 1,
-          "maxHostApi": 1,
-          "publishedAt": "2026-12-27T00:20:52Z",
-          "notes": "与鲸落影视 JLPlay v1.6.0-b26 同批构建，正式签名；需配套本体（guard 校验）。"
-        }
-      ]
+      "description": "独立扩展示例。",
+      "category": "扩展",
+      "versions": []
+    }
+  ],
+  "currentEntries": [
+    {
+      "id": "host",
+      "name": "Koreplay 自签名本体",
+      "kind": "host",
+      "description": "由 liweidee/Koreplay 自建发布工作流签名的应用本体。",
+      "category": "本体",
+      "versions": []
     },
     {
-      "id": "jingyu",
-      "name": "鲸语",
-      "kind": "vpm",
-      "moduleId": "io.github.hjdhnx.jingyu",
-      "description": "深海打宝小游戏：四职业、60 关主线、转职天赋套装、装备强化、离线收益。影视+ VPM 模块，存档保存在本机。",
-      "icon": "./icons/jingyu.png",
-      "versions": [
-        {
-          "version": "2.0.8",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v2.0.8/jingyu-v2.0.8-any.vpm",
-          "size": 3219673,
-          "sha256": "6679ff3eeff71c41821e1cbb31d1d1b4bea3c7ba0506a3536054ad4835e183bc",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-29T05:07:49Z",
-          "notes": "修复轮回存档迁移丢失；打磨阶段全系统可用。"
-        },
-        {
-          "version": "2.0.7",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v2.0.7/jingyu-v2.0.7-any.vpm",
-          "size": 3219654,
-          "sha256": "161f1c0f43262971ed0cfeaf7e48b4c0ca75805c264dd7017a4f7ff57601ce00",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-29T04:59:51Z",
-          "notes": "区域防重叠、轮回双击确认、免打扰10分钟、裂缝封顶撤退必显。"
-        },
-        {
-          "version": "2.0.5",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v2.0.5/jingyu-v2.0.5-any.vpm",
-          "size": 3219604,
-          "sha256": "a03324a5ef9dd277add43e4a3c4c0d8c7f8e893af1a4dc67e9eef2e443d32582",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-29T02:02:38Z",
-          "notes": "成就未达成/已达成页签；技能卡防抖；装备详情。"
-        },
-        {
-          "version": "2.0.4",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v2.0.4/jingyu-v2.0.4-any.vpm",
-          "size": 3219348,
-          "sha256": "cda0a8def3be984b3c1e699cbd04b970d9b16c01916ac294b40ba0a833e11e65",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-29T02:00:20Z",
-          "notes": "技能卡固定高度防抖动；装备详情与洗练对比。"
-        },
-        {
-          "version": "2.0.3",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v2.0.3/jingyu-v2.0.3-any.vpm",
-          "size": 3219206,
-          "sha256": "d9a1396d49584d3a34d6cf207b114611063f12abb6fdc5659b4adc7a319f1e0a",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-29T01:57:59Z",
-          "notes": "装备详情直观显示、洗练新旧对比可还原。"
-        },
-        {
-          "version": "2.0.2",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v2.0.2/jingyu-v2.0.2-any.vpm",
-          "size": 3218951,
-          "sha256": "eab61cb6af1b7fb87e5ca67a5b1b83c24bd241763422e5a390502f790a1b5649",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-29T01:09:08Z",
-          "notes": "修复点击进入秘境无效；含2.0轮回。"
-        },
-        {
-          "version": "2.0.1",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v2.0.1/jingyu-v2.0.1-any.vpm",
-          "size": 3218946,
-          "sha256": "f14e90d81119c895c6d944397ea5a3e1f0a99f24ba40b5941e7124428bf83ae3",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-29T01:03:26Z",
-          "notes": "修复龙宫全灭后不进下一波；含2.0轮回。"
-        },
-        {
-          "version": "1.8.8",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v1.8.8/jingyu-v1.8.8-any.vpm",
-          "size": 3217541,
-          "sha256": "47b15909e04f4253075992b0798886028d88e3f22b32ada1604e870fd44df351",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-29T00:58:08Z",
-          "notes": "修复龙宫点怪集火打死后战斗卡住不动。"
-        },
-        {
-          "version": "1.8.7",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v1.8.7/jingyu-v1.8.7-any.vpm",
-          "size": 3217538,
-          "sha256": "32b35b011c6e4d873f2a53df35955fa26106f39b4a0187edffbdbc6490d2a0c8",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-29T00:40:14Z",
-          "notes": "龙宫基准75关怪攻翻倍实力+运气挑战；伙伴碎片拓宽；撤退按钮。"
-        },
-        {
-          "version": "1.8.6",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v1.8.6/jingyu-v1.8.6-any.vpm",
-          "size": 3217533,
-          "sha256": "bac68f4509f5de995320c5527cf5f1432e54bf400a245b8f8faec1aa1e0b6c11",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-29T00:38:03Z",
-          "notes": "伙伴碎片拓宽来源、升星降门槛、老玩家补发15碎片；含龙宫撤退与难度修复。"
-        },
-        {
-          "version": "1.8.5",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v1.8.5/jingyu-v1.8.5-any.vpm",
-          "size": 3217303,
-          "sha256": "7c29b2055f5e01bec235be5168d183d2b5f28ea917a92941cf7972a068305265",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-29T00:34:09Z",
-          "notes": "龙宫撤退按钮防卡死；难度封顶60关基准，满级实力+运气可通关不平推。"
-        },
-        {
-          "version": "1.8.2",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v1.8.2/jingyu-v1.8.2-any.vpm",
-          "size": 3217150,
-          "sha256": "dba9e83b263a3c5e3a8c9a992720175d23292a015c0ece59e15a05995709a759",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-28T17:19:36Z",
-          "notes": "界面精修：血量名字深色药丸、技能卡配色、竞技场渐变。"
-        },
-        {
-          "version": "1.8.1",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v1.8.1/jingyu-v1.8.1-any.vpm",
-          "size": 3216949,
-          "sha256": "b57f601e9770069d98354e74f8e48abbd4046fada74bf0404e3b15488e928fb1",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-28T17:08:18Z",
-          "notes": "视觉对齐补齐：页底浅色、竞技场320高、按钮不竖排、血条加粗。"
-        },
-        {
-          "version": "1.8.0",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v1.8.0/jingyu-v1.8.0-any.vpm",
-          "size": 3216908,
-          "sha256": "b4fab8f17ab41fea11ed57a8783cbf4588263f1341676c9f775f3ec88e10255e",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-28T17:06:22Z",
-          "notes": "VPM界面视觉对齐空间版：浅色主题、药丸控制、大立绘竞技场、卡片面板。"
-        },
-        {
-          "version": "1.7.5",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v1.7.5/jingyu-v1.7.5-any.vpm",
-          "size": 3216263,
-          "sha256": "8fea65f9afd35b39a0c9605a2e80d8174df556bd7012557df74408db178fe85e",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-28T15:07:10Z",
-          "notes": "紧急修复启动崩溃界面半残（免打扰按钮+wrap变量两处），jsdom回归零报错。"
-        },
-        {
-          "version": "1.7.3",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v1.7.3/jingyu-v1.7.3-any.vpm",
-          "size": 3216261,
-          "sha256": "f83589df0c58dc43343d8a5b95bd9fe308dd5fee32ce055144fea08e8b0c77bb",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-28T14:22:26Z",
-          "notes": "超级倍速全流程试玩修复：满包神器保护、狂暴季掉率、护盾上限、一键穿戴神器优先、神龟再挑战等。"
-        },
-        {
-          "version": "1.7.2",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v1.7.2/jingyu-v1.7.2-any.vpm",
-          "size": 3216028,
-          "sha256": "f26e238b2e8bf61d6776e2d1d0b0bbdd19b27cf1a5e092c73ab18b889f9ee093",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-28T13:34:57Z",
-          "notes": "修复免打扰掉装弹窗：自动入包/满包自动分解，贵重装腾位保护。"
-        },
-        {
-          "version": "1.7.1",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v1.7.1/jingyu-v1.7.1-any.vpm",
-          "size": 3215763,
-          "sha256": "ffd2444c412a4b2de055cd78b0ee2c53a31f4f90c24661dc9c907a3543103fae",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-28T13:26:11Z",
-          "notes": "免打扰开关：2分钟无视奇遇/裂缝弹窗，安心整理装备技能。含二周目瑶池仙宫全部内容。"
-        },
-        {
-          "version": "1.7.0",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v1.7.0/jingyu-v1.7.0-any.vpm",
-          "size": 3215333,
-          "sha256": "9b2d6057bcfb664a5566e96f9e2273dca32345f6ea1c57d84234a60a1fd46f60",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-28T13:17:45Z",
-          "notes": "瑶池仙宫·二周目：五行龙珠集齐挑战通天神龟开启二周目，天界四区域推关，神龟存档点往返上下界，仙力10%反哺下界。"
-        },
-        {
-          "version": "1.6.1",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v1.6.1/jingyu-v1.6.1-any.vpm",
-          "size": 2934584,
-          "sha256": "8fd11481a0ec128ed0fb694821305e88221eaa1cbf9e7d4b8205992465b479a5",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-28T13:08:23Z",
-          "notes": "霓裳衣橱：鲸鱼娘8套主题时装（四职业各一张立绘），霓裳碎片特殊兑换，收集加成+主题小加成；宠物升星、小队战布局优化。"
-        },
-        {
-          "version": "1.6.0",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v1.6.0/jingyu-v1.6.0-any.vpm",
-          "size": 2188630,
-          "sha256": "dde86b330aa4a3078cbbaf9ce5829fb82329a9cbbc8a2518551892ee6b873483",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-28T13:00:20Z",
-          "notes": "双神器资料片：职业专武（龙王戟/烛龙杖/鲲鹏弓/麒麟杖）+隐藏神器定海神针（奇遇三线索→试炼必得）；神话龙Boss图鉴8种与四海龙王轮换；宠物升星抬等级上限至60；成就44个；小队战布局优化。"
-        },
-        {
-          "version": "1.5.0",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v1.5.0/jingyu-v1.5.0-any.vpm",
-          "size": 1771432,
-          "sha256": "a91e2593f11f55e88f78cee48016cb1b10b773a736a1ade8c540d15f8d3e0c69",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-28T12:39:49Z",
-          "notes": "神魔岛·龙宫资料片：80级上限、50级二次转职、55级神魔技、龙宫小队战副本、异次元裂缝数码图鉴、挑战券；含1.4.0深渊赛季词缀/七日签到/伙伴觉醒。"
-        },
-        {
-          "version": "1.3.1",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v1.3.1/jingyu-v1.3.1-any.vpm",
-          "size": 1269339,
-          "sha256": "f67027fb0525aa3cf55d0c53f6cafd9896de3a85184a547bb69db7987b7b4f5b",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-28T04:37:46Z",
-          "notes": "伙伴与悬赏资料片：6只伙伴陪打+被动、珍珠升级、每日悬赏；48种海洋图鉴、黄金怪、深海奇遇、洗练连击；一键穿戴、死亡满血复活、版本号显示。"
-        },
-        {
-          "version": "1.2.3",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v1.2.3/jingyu-v1.2.3-any.vpm",
-          "size": 1266039,
-          "sha256": "e7e056e58887d893a05be78185199d9bcb79df3bdae3732de4b329c53c3a2ac4",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-27T15:40:16Z",
-          "notes": "海洋图鉴：48种海洋生物打死点亮图鉴加属性、未解锁问号、科普，主线可见46种；黄金怪；深海奇遇/洗练/连击；图鉴入口按钮与版本号显示。"
-        },
-        {
-          "version": "1.2.2",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v1.2.2/jingyu-v1.2.2-any.vpm",
-          "size": 1266017,
-          "sha256": "03ab77308800e1386143fc685adf30ae5c46c38e7c6b8014ed17745480100db6",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-27T15:36:27Z",
-          "notes": "海洋图鉴资料片：48种海洋生物打死点亮图鉴加属性、未解锁问号、科普；黄金怪；深海奇遇/洗练/连击；界面显示版本号。"
-        },
-        {
-          "version": "1.0.3",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v1.0.3/jingyu-v1.0.3-any.vpm",
-          "size": 556763,
-          "sha256": "e194265283404be31759bcd9e47909621c3c0e12828c7af51bea991716f19050",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-27T15:11:54Z",
-          "notes": "进入下一关生命回满；掉率上调+6杀保底+精英必掉，自动出售装备下方可见；后期怪物成长放缓。"
-        },
-        {
-          "version": "1.0.2",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v1.0.2/jingyu-v1.0.2-any.vpm",
-          "size": 556356,
-          "sha256": "b50e7798397207147ce8faac71c6370cc94e9bbf6f8d1d5fc8ada0b4e258389a",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-27T14:58:45Z",
-          "notes": "强化提示移到装备下方常驻显示材料/成功率并带确认按钮；大招金色充能填充与就绪脉冲，技能显示当前能量。"
-        },
-        {
-          "version": "1.0.1",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v1.0.1/jingyu-v1.0.1-any.vpm",
-          "size": 554411,
-          "sha256": "adc4ae47db756ac734386f7712bf1c6f73a938980f363b3081740186407634e0",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-27T04:43:00Z",
-          "notes": "影视+ VPM 模块（module.json 身份 io.github.hjdhnx.jingyu），不绑定 guard；修复模块内游戏文件读取。"
-        }
-      ]
+      "id": "ui",
+      "name": "Koreplay 界面",
+      "kind": "plugin",
+      "description": "首页、媒体浏览、设置与播放器界面。",
+      "category": "界面",
+      "versions": []
     },
     {
-      "id": "carnival",
-      "name": "嘉年华",
-      "kind": "vpm",
-      "moduleId": "io.github.hjdhnx.carnival",
-      "description": "嘉年华游乐园小游戏：摩天轮、过山车、旋转木马、碰碰车、打弹珠、推币机、水果机、套圈、射气球、抓娃娃、打地鼠、投篮等15个设备，解锁经营、奖品收藏、成就与离线收益。影视+ VPM 模块，存档保存在本机。",
-      "icon": "./icons/carnival.png",
-      "versions": [
-        {
-          "version": "1.2.0",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/carnival/releases/download/module-v1.2.0/carnival-v1.2.0-any.vpm",
-          "size": 286318,
-          "sha256": "f4696a8a9c8eb7e1d3bcb1a62b53b3d9c7e0c2ba9c8ef9f4ba4a8b5b2dcd60e4",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-27T10:19:32Z",
-          "notes": "新增水果机（经典玛丽机跑灯押注），共15个设备。"
-        },
-        {
-          "version": "1.1.0",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/carnival/releases/download/module-v1.1.0/carnival-v1.1.0-any.vpm",
-          "size": 250848,
-          "sha256": "8a0e74b7f6a78457bcee0abcb75bb1de14d0cb2889c7c5d23995d4dd2f6a6299",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-27T10:08:01Z",
-          "notes": "新增打弹珠（弹珠机）与推币机，共14个设备。"
-        },
-        {
-          "version": "1.0.0",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/carnival/releases/download/module-v1.0.0/carnival-v1.0.0-any.vpm",
-          "size": 247383,
-          "sha256": "c944ae95a79702a40dfc2e57ffbe331a697eb6bc7c1ce689386b2990e79718fb",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-27T10:01:55Z",
-          "notes": "影视+ VPM 模块（module.json 身份 io.github.hjdhnx.carnival），不绑定 guard；首发版。"
-        }
-      ]
+      "id": "media3",
+      "name": "Media3 / Exo 播放器",
+      "kind": "plugin",
+      "description": "Media3 播放引擎。",
+      "category": "播放器",
+      "versions": []
     },
     {
-      "id": "catengine",
-      "name": "猫源引擎",
-      "kind": "vpm",
-      "moduleId": "org.local.catengine",
-      "description": "猫源 Node 包引擎：内置 Node 运行时跑 CatVodOpen 猫源（index.js+index.config.js），无内置猫源包、无内置预置接口。本地包与在线包双槽位各自保存互不覆盖且同时运行：文件选择猫源选 zip 导入、文件扫描先选文件夹只扫选定文件夹（不全盘扫，记住上次文件夹，打开插件页不扫、只手动扫描）点选导入存入猫源本地，文件选择按钮在左扫描按钮在右，点播配置粘贴 index.js.md5 链接导入（支持带账号密码的链接，md5 校验通过才导入）存入猫源在线。",
-      "icon": "./icons/catengine.png",
-      "versions": [
-        {
-          "version": "2.1.10",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261227/catengine-v2.1.10-arm64-v8a.vpm",
-          "size": 16212030,
-          "sha256": "133c96c58a8f64a11b9bcbeea8e038b52c515138d725f436179ccd557a830763",
-          "minSdk": 26,
-          "sdk": 8,
-          "publishedAt": "2026-12-27T09:00:51Z",
-          "notes": "VPM 模块（org.local.catengine），主人收集上架，不绑定 guard；安装时走 VPM 验签与信任确认。"
-        }
-      ]
+      "id": "ijk",
+      "name": "IJK 播放器",
+      "kind": "plugin",
+      "description": "IJK 播放引擎。",
+      "category": "播放器",
+      "versions": []
     },
     {
-      "id": "cctv",
-      "name": "央视片库",
-      "kind": "vpm",
-      "moduleId": "org.jmwpower.cctv",
-      "description": "央视网页换前端 UI 显示，直播、节目单回看与片库。",
-      "icon": "./icons/cctv.png",
-      "versions": [
-        {
-          "version": "0.1.10",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261227/cctv-v0.1.10-any.vpm",
-          "size": 325867,
-          "sha256": "1bbffd7f2b3ca4c233831e072208002cd1d7ada47bd33fa2a0496350b1b25a27",
-          "minSdk": 26,
-          "sdk": 11,
-          "publishedAt": "2026-12-27T09:00:51Z",
-          "notes": "VPM 模块（org.jmwpower.cctv），主人收集上架，不绑定 guard；安装时走 VPM 验签与信任确认。"
-        }
-      ]
+      "id": "java",
+      "name": "Java 运行时",
+      "kind": "plugin",
+      "description": "Java 接口运行支持。",
+      "category": "运行时",
+      "versions": []
     },
     {
-      "id": "drengine",
-      "name": "dr引擎",
-      "kind": "vpm",
-      "moduleId": "org.local.drengine",
-      "description": "道长 drpy 源引擎 + Web 源：接管 api 以 dr3/d3/dr2/d2/ds+.js 结尾或 .js api 带 ext 顶层 {\"dr\":1} 的源（dr2/ds/dr3/声明式），以及 web://、.web.json、.html+booster、网页地址带 ext {\"web\":1} 的 Web 源（WebView 注入 ds/fm 桥，进源直接打开页面；纯 .html 由宿主原生注册、.web.json 放源目录引擎自动注册，免配置片段且不重复）。",
-      "versions": [
-        {
-          "version": "1.7.7",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261227/drengine-v1.7.7-arm64-v8a.vpm",
-          "size": 1208759,
-          "sha256": "a16fd3088ad579b23d73225febf013ad647b16adbe8a59a5fcec6eb584f335bc",
-          "minSdk": 26,
-          "sdk": 8,
-          "publishedAt": "2026-12-27T09:00:51Z",
-          "notes": "VPM 模块（org.local.drengine），主人收集上架，不绑定 guard；安装时走 VPM 验签与信任确认。"
-        }
-      ]
+      "id": "python",
+      "name": "Python 运行时",
+      "kind": "plugin",
+      "description": "Python 接口运行支持。",
+      "category": "运行时",
+      "versions": []
     },
     {
-      "id": "duojudrama",
-      "name": "多聚短剧",
-      "kind": "vpm",
-      "moduleId": "org.jmwpower.duojudrama",
-      "description": "短剧聚推与剧场，阅听阅读听书漫画，原著与点评。",
-      "icon": "./icons/duojudrama.png",
-      "versions": [
-        {
-          "version": "0.1.38",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261227/duojudrama-v0.1.38-arm64-v8a.vpm",
-          "size": 5445134,
-          "sha256": "70671747c925a52d6020f64a31491b4590bfe0876b2776218f03cff84d925619",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-27T09:00:51Z",
-          "notes": "VPM 模块（org.jmwpower.duojudrama），主人收集上架，不绑定 guard；安装时走 VPM 验签与信任确认。"
-        }
-      ]
+      "id": "quickjs",
+      "name": "QuickJS 运行时",
+      "kind": "plugin",
+      "description": "JavaScript 接口运行支持。",
+      "category": "运行时",
+      "versions": []
     },
     {
-      "id": "duojuktv",
-      "name": "多聚K歌",
-      "kind": "vpm",
-      "moduleId": "org.jmwpower.duojuktv",
-      "description": "沉浸式全屏横屏 KTV：自己放歌曲库 db，系统文件选择器导入 db、本地 db 选择、直链字段/本地 MV 目录/解析模板播放、常驻视频窗、原唱伴唱、升降调/均衡器、扫码点歌全屏控制台、TV 遥控。",
-      "icon": "./icons/duojuktv.png",
-      "versions": [
-        {
-          "version": "0.2.29",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261227/duojuktv-v0.2.29-any.vpm",
-          "size": 1437715,
-          "sha256": "4e186fe9e1a4c02ecf7bb9253df1276bf43d16f32b96029b1bc2490a4281201e",
-          "minSdk": 26,
-          "sdk": 11,
-          "publishedAt": "2026-12-27T09:00:51Z",
-          "notes": "VPM 模块（org.jmwpower.duojuktv），主人收集上架，不绑定 guard；安装时走 VPM 验签与信任确认。"
-        }
-      ]
+      "id": "node",
+      "name": "Node.js 运行时",
+      "kind": "plugin",
+      "description": "Node.js 接口与项目运行支持。",
+      "category": "运行时",
+      "versions": []
     },
     {
-      "id": "hiker",
-      "name": "海阔引擎",
-      "kind": "vpm",
-      "moduleId": "org.vodplus.hiker",
-      "description": "海阔小程序 Rhino 引擎与 hiker:// 站源，含自定义小程序目录、规则库、云口令导入、订阅管理、定制入口页与模块内海阔浏览器（col_type 保真渲染 + 内部页路由），供宿主小程序界面调用。",
-      "icon": "./icons/hiker.png",
-      "versions": [
-        {
-          "version": "1.4.59",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261227/hiker-v1.4.59-any.vpm",
-          "size": 4001355,
-          "sha256": "41d6acb6ee29292f55c4b5ef9eb55b0de16051f06eb525bd4089e750ecfe78b7",
-          "minSdk": 24,
-          "sdk": 10,
-          "publishedAt": "2026-12-27T09:00:51Z",
-          "notes": "VPM 模块（org.vodplus.hiker），主人收集上架，不绑定 guard；安装时走 VPM 验签与信任确认。"
-        }
-      ]
+      "id": "nodeprojects",
+      "name": "Node.js 项目管理器",
+      "kind": "plugin",
+      "description": "导入本地 Node.js 项目并管理依赖、进程与日志。",
+      "category": "扩展",
+      "versions": []
     },
     {
-      "id": "juduoxing",
-      "name": "聚多星",
-      "kind": "vpm",
-      "moduleId": "org.jmwpower.juduoxing",
-      "description": "APP 化三模式：刷剧（抖音/小红书/聚推/剧场）+阅听（阅读/漫画/听书）+音乐，免登录。内置 Go 后端（端口 2577），页面在插件内打开，点推完整选集到宿主播放。自编译全面 TV UI 加固通用版：左导航+页内全屏播放阅读，32/64 位双架构，安卓 7.0+。手机装此包。",
-      "icon": "./icons/juduoxing.png",
-      "versions": [
-        {
-          "version": "0.9.5",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261227/juduoxing-v0.9.5-any.vpm",
-          "size": 9885602,
-          "sha256": "a6a5bb31ab57f8bd22388995ebc44d3df09a481f6c2be18b079314347dfff8f2",
-          "minSdk": 24,
-          "sdk": 8,
-          "publishedAt": "2026-12-27T09:00:51Z",
-          "notes": "VPM 模块（org.jmwpower.juduoxing），主人收集上架，不绑定 guard；安装时走 VPM 验签与信任确认。"
-        }
-      ]
+      "id": "ssh",
+      "name": "SSH 管理",
+      "kind": "plugin",
+      "description": "管理 SSH 主机、终端、文件与 Docker。",
+      "category": "扩展",
+      "versions": []
     },
     {
-      "id": "ktv",
-      "name": "唱KTV",
-      "kind": "vpm",
-      "moduleId": "org.local.ktv",
-      "description": "唱KTV插件版 v1.8: 点歌/原唱伴奏/手机版/扫码遥控, 与 pan-v1264 同源, 曲库共用壳 files/song.db",
-      "icon": "./icons/ktv.png",
-      "versions": [
-        {
-          "version": "1.8",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261227/ktv-v1.8-any.vpm",
-          "size": 155797,
-          "sha256": "4c0a5eef730c12f944669389a292e74ca8cb6589d2a5aeda8f65227410855656",
-          "minSdk": 26,
-          "sdk": 8,
-          "publishedAt": "2026-12-27T09:00:51Z",
-          "notes": "VPM 模块（org.local.ktv），主人收集上架，不绑定 guard；安装时走 VPM 验签与信任确认。"
-        }
-      ]
+      "id": "webpages",
+      "name": "网页",
+      "kind": "plugin",
+      "description": "浏览网页、搜索并播放页面媒体资源。",
+      "category": "扩展",
+      "versions": []
     },
     {
-      "id": "liquidglassmusic",
-      "name": "镜汐music",
-      "kind": "vpm",
-      "moduleId": "com.blanktimeline.liquidglassmusic",
-      "description": "液态玻璃音乐播放器：本地曲库、咪咕/B站与导入脚本源、液态玻璃/透明磨砂/声场视域主题、全屏歌词、伴唱K歌。",
-      "icon": "./icons/liquidglassmusic.png",
-      "versions": [
-        {
-          "version": "0.7.283",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261227/liquidglassmusic-v0.7.283-any.vpm",
-          "size": 806316,
-          "sha256": "d67d0142f239eddb000d282942ae265b5f35d3e0918bc63d26abd9bb24049456",
-          "minSdk": 26,
-          "sdk": 8,
-          "publishedAt": "2026-12-27T09:00:51Z",
-          "notes": "VPM 模块（com.blanktimeline.liquidglassmusic），主人收集上架，不绑定 guard；安装时走 VPM 验签与信任确认。"
-        }
-      ]
+      "id": "zhuiju",
+      "name": "追剧",
+      "kind": "plugin",
+      "description": "追剧推荐、追更、剧评与高级配置。",
+      "category": "扩展",
+      "versions": []
     },
     {
-      "id": "mediahub",
-      "name": "影音资料台",
-      "kind": "vpm",
-      "moduleId": "org.vodplus.mediahub",
-      "description": "详情页「影评」入口打开影音资料台：资料卡、预告片、短评、影评、讨论五个标签；豆瓣与 TMDB 可切换优先级：豆瓣优先、TMDB 优先或仅 TMDB；TMDB 需在模块设置填写自己的 Key。",
-      "icon": "./icons/mediahub.png",
-      "versions": [
-        {
-          "version": "1.4.2",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261227/mediahub-v1.4.2-any.vpm",
-          "size": 59088,
-          "sha256": "1b0c9fab1ff406cdc93ced29a0bd4b4803dcde1a81b197c2e8ec9bc1db1c926c",
-          "minSdk": 26,
-          "sdk": 10,
-          "publishedAt": "2026-12-27T09:00:51Z",
-          "notes": "VPM 模块（org.vodplus.mediahub），主人收集上架，不绑定 guard；安装时走 VPM 验签与信任确认。"
-        }
-      ]
+      "id": "novel",
+      "name": "小说",
+      "kind": "plugin",
+      "description": "小说阅读扩展。",
+      "category": "扩展",
+      "versions": []
     },
     {
-      "id": "mt",
-      "name": "MD管理器",
-      "kind": "vpm",
-      "moduleId": "org.local.mt",
-      "description": "MD管理器插件版 v10.7(原MT管理器改名): 双栏文件管理/编辑器/压缩/书签/回收站/网盘, 与 pan-v1273 同源整包改名; m3u/txt/db/json/py/影视/磁力按资源管理式读取: db/json封面+分类层/结构化维度, 磁力网格多选, py借宿主Python引擎跑Spider(分类/筛选/搜索/详情选集/播放现解析, 普通py回编辑器), MD式底栏长按多选(设置-影视读取可关); Via浏览器集成: MD内抽屉浏览器折叠段(工具下面, 点开展开)全屏主页+输入网址, html文件点开Via打开(设置可关), 宿主入口只留MD管理器一个, 底栏五键后WebHome快捷键(滑动底栏第二页点开站点面板, 排py挂载键前, 设置Via浏览器段可关默认开); WebHome资源管理浏览器(默认开: MD内本地HTTP服务127.0.0.1随机端口服务端取首文档带UA。",
-      "icon": "./icons/mt.png",
-      "versions": [
-        {
-          "version": "10.7",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261227/mt-v10.7-any.vpm",
-          "size": 3779434,
-          "sha256": "8800e1cbbe744a96ab0ada9921aeb189781be43589c3b26f32c6e578a5815ab4",
-          "minSdk": 26,
-          "sdk": 8,
-          "publishedAt": "2026-12-27T09:00:51Z",
-          "notes": "VPM 模块（org.local.mt），主人收集上架，不绑定 guard；安装时走 VPM 验签与信任确认。"
-        }
-      ]
+      "id": "comic",
+      "name": "漫画",
+      "kind": "plugin",
+      "description": "漫画阅读扩展。",
+      "category": "扩展",
+      "versions": []
     },
     {
-      "id": "mt-qingxin",
-      "name": "MD管理器清新版",
-      "kind": "vpm",
-      "moduleId": "org.local.mt.qingxin",
-      "description": "MD管理器清新版 v6.9.44 MT经典平铺版(与原版共存): 双栏文件管理/编辑器/压缩/书签/回收站/网盘; 影视读取(m3u/txt/db/json/py/磁力); Via浏览器; 底栏搜索/WebHome(关键词/网址/本地html); 菜单按钮(底部窄条菜单)/侧边栏书签; 6个主题(MT经典/清爽蓝/薄荷绿/暖阳橙/简约深色/纯净白), 设置重新分类卡片化。",
-      "icon": "./icons/mt-qingxin.png",
-      "versions": [
-        {
-          "version": "6.9.44",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261227/mt-qingxin-v6.9.44-any.vpm",
-          "size": 3802609,
-          "sha256": "fc48328273e79b293d5806909b5f1a0d8051c2fc3ebdebc43da7773c7521d811",
-          "minSdk": 26,
-          "sdk": 8,
-          "publishedAt": "2026-12-27T09:00:51Z",
-          "notes": "VPM 模块（org.local.mt.qingxin），主人收集上架，不绑定 guard；安装时走 VPM 验签与信任确认。"
-        }
-      ]
+      "id": "audio",
+      "name": "听书",
+      "kind": "plugin",
+      "description": "听书与有声内容扩展。",
+      "category": "扩展",
+      "versions": []
     },
     {
-      "id": "musick",
-      "name": "MusicK",
-      "kind": "vpm",
-      "moduleId": "org.jmwpower.musick",
-      "description": "纯音乐模块：七源（酷我/酷狗/QQ/网易云/咪咕/汽水/哔哩哔哩）搜索/榜单/歌单/歌手/评论/MV，播放队列拖拽，系统媒体通知/锁屏控制，官方沉浸全屏，推壳指定起播首，本地音乐多文件夹扫描分组、歌曲下载断点续传、睡眠定时/均衡器/倍速，免登录，七平台万象解析设置（自备key，默认只有汽水开，原线不足65秒或失败才调用）；请求日志（全部对外请求徽标归类、敏感参数打码）。不接管宿主播放器。内置 Go 后端（端口 2591）。",
-      "icon": "./icons/musick.png",
-      "versions": [
-        {
-          "version": "0.3.64",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261227/musick-v0.3.64-arm64-v8a.vpm",
-          "size": 5458448,
-          "sha256": "b8ec181daec6abed4f901c2b38540a189a9b3d24174926aeb00b6749499692f6",
-          "minSdk": 26,
-          "sdk": 11,
-          "publishedAt": "2026-12-27T09:00:51Z",
-          "notes": "VPM 模块（org.jmwpower.musick），主人收集上架，不绑定 guard；安装时走 VPM 验签与信任确认。"
-        }
-      ]
-    },
-    {
-      "id": "pluginmarket",
-      "name": "JmwPower插件市场",
-      "kind": "vpm",
-      "moduleId": "org.jmwpower.pluginmarket",
-      "description": "浏览、安装、上传与评论插件，已安装一目了然。",
-      "icon": "./icons/pluginmarket.png",
-      "versions": [
-        {
-          "version": "0.1.6",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261227/pluginmarket-v0.1.6-any.vpm",
-          "size": 116576,
-          "sha256": "980ff99bcc6638743ea215eaf547d996e878a1137f6ba9faccce98588db47466",
-          "minSdk": 26,
-          "sdk": 11,
-          "publishedAt": "2026-12-27T09:00:51Z",
-          "notes": "VPM 模块（org.jmwpower.pluginmarket），主人收集上架，不绑定 guard；安装时走 VPM 验签与信任确认。"
-        }
-      ]
-    },
-    {
-      "id": "shengnvguo",
-      "name": "圣女果",
-      "kind": "vpm",
-      "moduleId": "org.jmwpower.shengnvguo",
-      "description": "抖音+红果短剧+番茄阅读听书合并插件，免登录。内置 Go 后端（端口 2579），页面在插件内打开。",
-      "versions": [
-        {
-          "version": "0.1.50",
-          "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261227/shengnvguo-v0.1.50-arm64-v8a.vpm",
-          "size": 3977585,
-          "sha256": "7ed8853cc8e0d84fb7348702830949a21b3f4bfdd7bada55b0b3ccce51e7123d",
-          "minSdk": 26,
-          "sdk": 8,
-          "publishedAt": "2026-12-27T09:00:51Z",
-          "notes": "VPM 模块（org.jmwpower.shengnvguo），主人收集上架，不绑定 guard；安装时走 VPM 验签与信任确认。"
-        }
-      ]
-    },
-    {
-      "id": "tushuguan",
-      "name": "图书馆",
-      "kind": "vpm",
-      "moduleId": "org.jmwpower.tushuguan",
-      "description": "本地书架与书城，EAPI 推荐/热门、自动镜像与内置账号下载。",
-      "icon": "./icons/tushuguan.png",
-      "versions": [
-        {
-          "version": "0.5.2",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261227/tushuguan-v0.5.2-any.vpm",
-          "size": 127521,
-          "sha256": "ee734ec5b465aadba1e62ca12fd55bec053ff19cd253a459574020f7b3a659c8",
-          "minSdk": 26,
-          "sdk": 11,
-          "publishedAt": "2026-12-27T09:00:51Z",
-          "notes": "VPM 模块（org.jmwpower.tushuguan），主人收集上架，不绑定 guard；安装时走 VPM 验签与信任确认。"
-        }
-      ]
-    },
-    {
-      "id": "yingshixiaowanju",
-      "name": "影视小玩具",
-      "kind": "vpm",
-      "moduleId": "com.mickvvw.yingshixiaowanju",
-      "description": "只要影视：默认百度资源，CMS/py站点排序/桌面快捷方式、下滑自动加载、自带播放模板、历史收藏删除编辑设置，打开插件局域网可被发现且对接带记忆、手机遥控带源管理（卸载/排序/清空数据），手机投屏播放链接（/cast 进自带模板）、未启动状态丸红框一直抖动、修局域网接收 bind 占用未启动、手机遥控直接控插件控件（方向移绿框焦点/确定点击/播放页媒体键，控不了其他 App），带 libxiaowanju.so 双架构；1.16.0 返回最多退到插件主UI、主UI按返回永不退出插件（删2秒再按退出、启动清旧页面栈防残留误判、goHome弹栈不被主页永真挡住）、历史/收藏带影视信息（海报+影视名+看到第几集/站点/时间/meta，点卡先记影视名补详情空标题、旧记录互补不退化只剩集名）；1.15.0 全屏钮去重只留视频右下角一个（删播放器下方控制行第二个）、返回只是返回上一页不会退出插件（子页。",
-      "icon": "./icons/yingshixiaowanju.png",
-      "versions": [
-        {
-          "version": "1.16.0",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261227/yingshixiaowanju-v1.16.0-any.vpm",
-          "size": 103458,
-          "sha256": "5045cb4414c2e6f204010b689f986abc8fe1824dd2434ff118677c47f99d3df4",
-          "minSdk": 24,
-          "sdk": 8,
-          "publishedAt": "2026-12-27T09:00:51Z",
-          "notes": "VPM 模块（com.mickvvw.yingshixiaowanju），主人收集上架，不绑定 guard；安装时走 VPM 验签与信任确认。"
-        }
-      ]
+      "id": "demo",
+      "name": "计算器 Demo",
+      "kind": "plugin",
+      "description": "独立扩展示例。",
+      "category": "扩展",
+      "versions": []
     }
   ]
 }

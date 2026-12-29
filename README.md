@@ -1,67 +1,37 @@
-# 鲸落影视 JLPlay 插件市场
+# Koreplay 自签名插件市场
 
-鲸落影视（JLPlay，`com.hjdhnx.whalefall`）未内置插件的订阅源。鲸落影视 APK 已内置预装
-`ui`、`media3`、`java`、`quickjs`、`python` 五个插件；本市场提供其余插件，按需安装：
-
-| 插件 | 说明 |
-| --- | --- |
-| `ijk` | IJK 播放器 |
-| `node` | Node.js 运行时 |
-| `zhuiju` | 追剧 |
-| `nodeprojects` | Node.js 项目管理器 |
-| `ssh` | SSH 管理（终端/SFTP/Docker，移植自 koreplay-plugin-sdk） |
-| `webpages` | 网页（底部导航浏览，移植自 koreplay-plugin-sdk） |
-| `novel` | 小说（阅读扩展，须在「特殊源归类」加小说源） |
-| `comic` | 漫画（阅读扩展，须在「特殊源归类」加漫画源） |
-| `audio` | 听书（阅读扩展，须在「特殊源归类」加听书源） |
-| `demo` | 计算器 Demo |
-| `jingyu` | 鲸语（深海打宝小游戏，`kind: vpm` 影视+模块） |
-
-仅提供 `arm64-v8a` 版，与鲸落影视 arm64 本体配套。
+这是 `liweidee/Koreplay` 自签名版本专用的插件市场，不是 Koreplay 官方市场。
+市场只收录由 `liweidee/Koreplay` 自有发布密钥签名，并与对应 Release 同批构建的本体和插件。
 
 ## 订阅地址
 
-在鲸落影视的插件市场里把订阅源填为：
-
-```
-https://raw.githubusercontent.com/hjdhnx/JLPlay-market/main/market/catalog.json
+```text
+https://liweidee.github.io/Koreplay-market/market/catalog.json
 ```
 
-## 为什么不能用官方市场
+自签名客户端已将此地址作为首次安装时的默认订阅源。目录同时提供 `arm64-v8a` 和
+`armeabi-v7a`，没有预装插件；界面、运行时和扩展均按需安装。
 
-`.koreplugin` 插件包绑定宿主的正式签名证书与 `libmobile_guard.so` 的精确哈希。
-鲸落影视使用自有正式签名，官方 Koreplay 市场的插件装不上；本市场的插件与鲸落影视
-本体同批 CI 构建、同一签名，`catalog.json` 里也带了配套的 `guardSha256`，
-市场页会据此判断是否需要先升级本体。
+## 签名与兼容性
 
-## 同步机制
+`.koreplugin` 与 APK 使用同一自有发布证书，并绑定同批宿主的 guard 哈希和接口范围。
+官方 Koreplay 或鲸落影视市场中的插件不能用于本客户端，本市场的包也不能用于官方版。
+由于当前与官方版使用相同安装包名而签名不同，两者互斥安装，切换前需要卸载并备份数据。
+首次同步会把公开证书 SHA-256 写入目录的 `releaseCertificateSha256`；之后任何使用
+另一把证书的 Release 都会被拒绝，避免两套签名的组件混入同一市场。
 
-不需要手动搬插件。`.github/workflows/sync-market.yml` 会：
+## 发布与同步
 
-- 每天 09:17（Asia/Shanghai）自动检查 [hjdhnx/Koreplay](https://github.com/hjdhnx/Koreplay)
-  的最新发行版；也可以在 Actions 页手动 `Run workflow` 立即同步（可指定源标签）。
-- 下载未内置插件，逐个校验 `plugin.json`（包名、正式签名指纹、版本、guard 一致性），
-  校验不过就中止，不发布。
-- 把插件发布到本仓库的 Release（标签 `plugins-<插件版本>`），并重新生成
-  `market/catalog.json` 提交回 `main`。旧版本条目保留，老本体仍能选到配套版本。
+市场由 `liweidee/Koreplay` 仓库的 `Sync self-signed plugin market` 工作流手动触发同步：
 
-所以鲸落影视每次发版后，市场最迟次日上午自动跟上；想立刻跟上就手动跑一次工作流。
+1. 只选择 `vX.Y.Z-fork.N` 形式的正式 Release。
+2. 核对源 Release 对应的成功 CI 构建记录和签名证书身份。
+3. 校验 APK、插件签名、版本、guard、接口及兼容性。
+4. 把新增安装包归档到本仓库的 `market/packages/`，保留旧版本，并更新
+   `market/catalog.json` 和 `market/SHA256SUMS`。
 
 ## 许可证与来源
 
-插件源自 [Koreplay](https://github.com/hjdhnx/Koreplay/tree/feat/arm64-seed-core)
-（上游 [ingriddaleusag-dotcom/Koreplay](https://github.com/ingriddaleusag-dotcom/Koreplay)）；
-`ssh` 与 `webpages` 源码移植自上游
-[koreplay-plugin-sdk](https://github.com/ingriddaleusag-dotcom/koreplay-plugin-sdk)
-的 `plugins/`，与本体同批构建封包。
-按 AGPL-3.0 分发，见 [LICENSE](LICENSE)；对应源码即上链的 fork 分支。
-本市场是鲸落影视的自有订阅源，不是 Koreplay 官方市场。
-
-## vpm 条目（kind: vpm）
-
-除 `.koreplugin` 外，目录支持影视+ VPM 模块条目：`kind` 为 `vpm`，带
-`moduleId`（模块 `module.json` 的 id）；版本项 `abi` 为 `any`、带模块
-`sdk` 版本，**不带 `guardSha256`**（不绑定本体签名/guard，模块自带签名）。
-`url` 可指向外部仓库 Release 直链。vpm 条目由人工维护，
-`tools/sync_market.py` 每日同步时会原样保留，不会被刷掉。
-客户端安装 vpm 条目时走扩展模块安装流程（校验 sha256 后按 .vpm 安装）。
+本体与插件源自 AGPL-3.0 的 Koreplay；对应完整源码与修改见
+[liweidee/Koreplay](https://github.com/liweidee/Koreplay)。保留原项目的 `LICENSE`
+及上游声明，本仓库不包含第三方 VPM 模块。
