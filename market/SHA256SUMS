@@ -1,4 +1,7 @@
+d56a4bfc3973f9afdb38737b9c4347356600486dad1ae59ff667a2c0f102004d  packages/host/1.0.1/all/Koreplay-mobile-universal-v1.0.1.apk
 dd51816cb6935bd559205724b5f5302474e357c1103f44dcd7946a579ce4e7ea  packages/host/1.0.0/all/Koreplay-mobile-universal-v1.0.0.apk
+45a42c9bf201f318992537395a588acaf45338773f54004545385bf567be4a38  packages/ui/1.0.1/armeabi-v7a/ui-armeabi-v7a-v1.0.1.koreplugin
+b33e97b092517d1b3c109b3294db7cdf4c3ae4ea9766076c995b90aedef5f64f  packages/ui/1.0.1/arm64-v8a/ui-arm64-v8a-v1.0.1.koreplugin
 998bc955bbdda20f733453d317b81185de00f9c31c9f1bd43b14e3603f4d81ab  packages/ui/1.0.0/armeabi-v7a/ui-armeabi-v7a-v1.0.0.koreplugin
 9110accaedb438dfde4527b161cad95a25b5da0ba24d57c811803e0103b9d051  packages/ui/1.0.0/arm64-v8a/ui-arm64-v8a-v1.0.0.koreplugin
 6c3e7d016410b1e6f690d2e3068104a52174e1f5f6173898d8e85bb4b81da2d3  packages/media3/1.0.0/armeabi-v7a/media3-armeabi-v7a-v1.0.0.koreplugin
@@ -13,8 +16,12 @@ b7d6c6e0de0c40fce4ca5676c42e38191f1b0d88860dc1d4c0cd0211a19f8515  packages/pytho
 a8bb81b4a410a49f878e0c5e2a473b894162230a6d9a1a3b322ec9427d7eee3e  packages/quickjs/1.0.0/arm64-v8a/quickjs-arm64-v8a-v1.0.0.koreplugin
 73edc4071496b260406d224128d4a882df614406e8433e6c14355cbea6e4f686  packages/node/1.0.0/armeabi-v7a/node-armeabi-v7a-v1.0.0.koreplugin
 76302c16595a4b3a40055810cd3be75261cdfadf549171272b071c112e0e46c8  packages/node/1.0.0/arm64-v8a/node-arm64-v8a-v1.0.0.koreplugin
+30fdccf0f9e2d95c1c56392b7b242058c45758a003ad77710fc1cb7352d52ce3  packages/nodeprojects/1.0.1/armeabi-v7a/nodeprojects-armeabi-v7a-v1.0.1.koreplugin
+cc8992567cba8c8d643e5863eabc7c39a6db8a1398af2409b53fc993f5012c6c  packages/nodeprojects/1.0.1/arm64-v8a/nodeprojects-arm64-v8a-v1.0.1.koreplugin
 32469e262ddc5f2a1d94ed5a2ded0a7a80250f413f91db59afd190952d8ddedd  packages/nodeprojects/1.0.0/armeabi-v7a/nodeprojects-armeabi-v7a-v1.0.0.koreplugin
 27c4b5f9ba95eaa3d8c13e9f5e82a7b1310ddcf99b82858d634320df76cf8257  packages/nodeprojects/1.0.0/arm64-v8a/nodeprojects-arm64-v8a-v1.0.0.koreplugin
+a216e38e6987b7fd250701df5d5435d8453e204e0a6ddbaf5ae6b08c0a7824cb  packages/zhuiju/1.0.1/armeabi-v7a/zhuiju-armeabi-v7a-v1.0.1.koreplugin
+5a79e14f618e9835ec02944fb322568e44f64752856a8dcd1ce5fb6830d3a4fe  packages/zhuiju/1.0.1/arm64-v8a/zhuiju-arm64-v8a-v1.0.1.koreplugin
 5266f029d5896468e3e7b848a4e5b35846dec869cde1fc5f6b42939180dbb3d0  packages/zhuiju/1.0.0/armeabi-v7a/zhuiju-armeabi-v7a-v1.0.0.koreplugin
 49fb8348d60e95661b7f5ad99b5298cba44cecf6e86504e2788f3e8f0b3878b1  packages/zhuiju/1.0.0/arm64-v8a/zhuiju-arm64-v8a-v1.0.0.koreplugin
 ab1ec96c4f0c397ef6e7b0f401ecc11b04436c573096ee8513a7a9fe3f100fa4  packages/novel/1.0.0/armeabi-v7a/novel-armeabi-v7a-v1.0.0.koreplugin
